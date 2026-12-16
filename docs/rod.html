@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceXpanse | ROD blockchain and coin</title>
+<meta name="description" content="ROD is the native utility coin and public name-value blockchain of SpaceXpanse. Network specifications, wallets, mining and sources.">
+<meta name="theme-color" content="#1b2855">
+<link rel="canonical" href="https://www.spacexpanse.org/rod.html">
+<link rel="icon" href="./assets/img/spacexpanse-logo.png">
+<link rel="stylesheet" href="./assets/css/site.css">
+<link rel="alternate" type="application/json" href="./.well-known/spex.json" title="Read-only discovery manifest">
+<link rel="alternate" type="text/markdown" href="./spex.md" title="Technical notes">
+<script src="./assets/js/path-data.js" defer></script>
+<script src="./assets/js/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a><header id="menu"><div class="wrap">
+<a href="./index.html" class="brand"><img src="./assets/img/spacexpanse-logo.png" width="35" height="35" alt="">SpaceXpanse</a>
+
+<label class="rolepick" for="role">View as <select id="role"><option value="anyone">Anyone</option>
+<option value="player">A player</option>
+<option value="creator">A creator</option>
+<option value="builder">A developer</option>
+<option value="business">A business</option>
+<option value="ai">An AI developer</option>
+<option value="investor">A supporter / investor</option>
+<option value="skeptic">A reviewer</option>
+<option value="research">A researcher / educator</option></select></label>
+<nav aria-label="Main navigation"><details><summary>Explore</summary><div class="navpanel">
+<a href="#utility">Utility</a><a href="#get-rod">Wallets and mining</a><a href="#specs">Specifications</a><a href="#distribution">Supply</a><a href="#links">Resources</a>
+</div></details>
+<a href="./index.html#start">Start</a>
+<details><summary>Downloads</summary><div class="navpanel">
+<a href="https://github.com/SpaceXpanse/Metaverse/releases">Simulator (Windows, alpha)</a><a href="https://github.com/SpaceXpanse/rod-core-wallet/releases">ROD Core wallet</a><a href="./rod.html#miners">ROD miners</a><a href="./docs/SpaceXpanse_OpenSpeX_Whitepaper_v2.2.1_Dec2026.pdf">Whitepaper (Dec 2026)</a>
+</div></details>
+<details><summary>Resources</summary><div class="navpanel">
+<a href="./rod.html">ROD blockchain and coin</a><a href="https://explorer.rod.spacexpanse.org/">Block explorer</a><a href="https://docs.spacexpanse.org/">Documentation</a><a href="https://github.com/SpaceXpanse">GitHub</a><a href="https://spacexpanse.substack.com/">News</a><a href="https://discord.gg/uPJdncgrBe">Discord</a><a href="./index.html#join">Contact and support</a>
+</div></details>
+<a href="https://openspex.org/">OpenSpeX</a><a href="./index.html">Home</a></nav>
+</div></header><main id="main" tabindex="-1">
+<section id="top" class="hero space"><div class="wrap rod-hero">
+<div>
+<p class="eyebrow">SpaceXpanse ROD · Native utility coin</p>
+<h1>ROD blockchain and coin (Ɍ)</h1>
+<p class="lede">ROD is the public proof-of-work blockchain of SpaceXpanse. Its native coin (ticker ROD) pays network fees and can be transferred between addresses. Its name-value records support transferable identifiers, public data and commitments.</p>
+<p>An app can publish a digital fingerprint of a result on ROD. Anyone with the original file can compare it later. OpenSpeX does not require this step.</p>
+<p class="role-note" data-copy="rod">The browser examples work without a wallet. Registering a public name on ROD requires a transaction.</p>
+<div class="actions">
+<a href="https://github.com/SpaceXpanse/rod-core-wallet/releases" class="btn">Download ROD Core</a><a href="#get-rod" class="btn alt">Wallets and mining</a>
+</div>
+</div>
+<img src="./assets/img/spacexpanse-logo.png" alt="SpaceXpanse logo" width="180" height="180">
+</div></section><section id="utility" class="section "><div class="wrap">
+<h2>What ROD does</h2>
+<div class="grid">
+<article class="card"><h3>Transfer value</h3>
+<p>Send or receive native ROD coins. On-chain transactions pay fees in ROD.</p></article><article class="card"><h3>Register and update names</h3>
+<p>Names are transferable. Their owner controls updates with the relevant key; anyone can read the public value. Registered names do not expire.</p></article><article class="card"><h3>Anchor evidence</h3>
+<p>Store a small public record or cryptographic commitment. A commitment alone does not establish the truth or availability of off-chain evidence.</p></article><article class="card"><h3>Support application economies</h3>
+<p>Applications can use names, assets, game-specific rules, atomic trading and optional rewards. Availability depends on the component; no guaranteed payment or cross-game compatibility.</p></article>
+</div>
+<p class="ref"><a href="./docs/SpaceXpanse_OpenSpeX_Whitepaper_v2.2.1_Dec2026.pdf#page=21">Whitepaper: ROD foundations</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet">Core code</a> · <a href="https://github.com/SpaceXpanse/libspex/tree/dev">SpeX Library</a></p>
+</div></section>
+<section id="get-rod" class="section light"><div class="wrap">
+<h2>Get and use ROD</h2>
+<div class="grid">
+<article class="card"><h3>Desktop wallet</h3>
+<p>ROD Core is a full node and desktop wallet. Check the release for your operating system.</p>
+<p><a href="https://github.com/SpaceXpanse/rod-core-wallet/releases">Download Core</a></p></article><article class="card"><h3>Browser wallet</h3>
+<p>Experimental Coinb.in-derived browser wallet. Review code and limitations.</p>
+<p><a href="https://wallet.rod.spacexpanse.org/">Open web wallet</a></p></article><article class="card"><h3>Receive or exchange</h3>
+<p>Receive ROD at your own wallet address or check independent market listings; listing and service availability can change.</p>
+<p><a href="https://coinpaprika.com/coin/rod-spacexpanse/">Market directory</a></p></article><article class="card"><h3>Mine ROD</h3>
+<p>Use suitable mining software and hardware. Solo or pool mining depends on configuration and network conditions.</p>
+<p><a href="#miners">Mining resources</a></p></article>
+</div>
+<p class="notice">Keep private keys and recovery material secret. Do not expose wallet RPC to the public internet. Confirm service availability before using it; experimental swap and wallet software are not production guarantees.</p>
+<h3 id="miners" style="margin-top:26px">Mining software and pools</h3>
+<div class="linkrow">
+<a href="https://github.com/SpaceXpanse/nsgminer">NSGminer</a><a href="https://github.com/SpaceXpanse/ccminer/releases">Legacy NVIDIA miner</a><a href="https://github.com/SpaceXpanse/sgminer/releases">Legacy AMD miner</a><a href="https://miningpoolstats.stream/spacexpanse-neoscrypt">NeoScrypt pools</a><a href="https://miningpoolstats.stream/spacexpanse-sha">SHA-256d pools</a>
+</div>
+<p>CPU wallet generation is historical and may be impractical at current network difficulty. Pool and miner compatibility may vary.</p>
+</div></section>
+<section id="specs" class="section "><div class="wrap">
+<h2>Network specifications</h2>
+<p>These figures describe ROD Core 0.6.8.10. They are not live network measurements.</p>
+<dl class="rod-specs">
+<div>
+<dt>Network</dt>
+<dd>Mainnet; Bitcoin lineage through Namecoin and Xaya. Target aggregate block interval: 30 seconds after activation.</dd>
+</div>
+<div>
+<dt>Mining</dt>
+<dd>NeoScrypt-Xaya target 40 seconds; SHA-256d target 120 seconds after height 55,560. Expected 75% / 25% ratio, not a fixed four-block sequence. SHA-256d merged mining chain ID 1899.</dd>
+</div>
+<div>
+<dt>Names and values</dt>
+<dd>Maximum name 256 bytes, value 2,048 bytes. Minimum name output amount: 0.01 ROD, distinct from the transaction fee. Owners can update public values.</dd>
+</div>
+<div>
+<dt>Addresses</dt>
+<dd>P2PKH prefix 60 (R); P2SH prefix 75; Bech32 HRP rod.</dd>
+</div>
+<div>
+<dt>Network ports</dt>
+<dd>P2P 11998. Public setup and ROD API configuration use RPC 11999; inspected Core base default is 11998. Set the RPC port explicitly for your own node; keep RPC private.</dd>
+</div>
+<div>
+<dt>Confirmations</dt>
+<dd>Coinbase maturity: 120 blocks. Waiting for six confirmations is a historical spend recommendation, not a universal consensus rule. Applications choose their confirmation policies.</dd>
+</div>
+<div>
+<dt>Block reward</dt>
+<dd>1 ROD per block before height 55,560. Then 800, 400, 200, 100 and 50 ROD in height-based subsidy periods 0 to 4 (1,054,080 blocks each). For periods 5 to 63 the code applies a 1.02956 growth factor; from period 64 it returns zero. Fees are separate.</dd>
+</div>
+<div>
+<dt>Before activation</dt>
+<dd>Both mining algorithms target 60 seconds before height 55,560; then the targets become 40 and 120 seconds.</dd>
+</div>
+</dl>
+<p class="ref"><a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8.10/src/consensus/params.h">Activation, timing and minimum name output</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8.10/src/validation.cpp">Subsidy formula</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8.10/src/chainparams.cpp">Network and address parameters</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8.10/src/chainparamsbase.cpp">RPC defaults</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8.10/src/chainparamsbase.h">Port constructor</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8.10/src/consensus/consensus.h">Coinbase maturity</a> · <a href="https://github.com/SpaceXpanse/rod-api-server">Published API setup</a> · <a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf">Historical specs PDF</a></p>
+</div></section>
+<section id="distribution" class="section light"><div class="wrap">
+<h2>Supply and distribution</h2>
+<p>Historical published allocation, not a current circulation audit.</p>
+<dl class="rod-specs">
+<div>
+<dt>Premine</dt>
+<dd>199,999,998 ROD, historically reported in the developer 3-of-4 multisig.</dd>
+</div>
+<div>
+<dt>Burned</dt>
+<dd>50,000,001 ROD reported burned.</dd>
+</div>
+<div>
+<dt>Time locks</dt>
+<dd>100,000,000 ROD assigned to addresses with target blocks 2,108,160 and 3,162,240. Remaining allocation for development.</dd>
+</div>
+<div>
+<dt>ICO / IEO</dt>
+<dd>None reported.</dd>
+</div>
+</dl>
+<div class="notice">
+<h3>Published supply figures require reconciliation</h3>
+<p>The historical stated maximum of 4,615,066,365 ROD (historical total 4,565,066,364) does not reconcile with the current source subsidy schedule. The December whitepaper models approximately 10.276 billion ROD through period 63 on a nominal full-period basis, before actual accepted-chain adjustments. This is not verified issuance or a revised cap. The proposed period-37 terminal rule is not adopted. <a href="./docs/SpaceXpanse_OpenSpeX_Whitepaper_v2.2.1_Dec2026.pdf#page=23">Whitepaper: monetary supply reconciliation</a>.</p>
+</div>
+<details class="faq"><summary>Historical published allocation addresses</summary><p class="mono">Burn: XXXXXXXXXXXXXXXXXXXXXXXXXXXXarcLhe<br>Target block 2,108,160: XJ42YyhuW1DvckXMedC1qT9VNa9je9gvAG<br>Target block 3,162,240: XW9bp37dYUnw44o2cEgT33vBXFEKFvWL5d</p>
+<p>These are historical reported addresses, not verification of current spendability or balances.</p></details><p class="ref"><a href="https://github.com/SpaceXpanse/rod-core-wallet/blob/0.6.8/doc/spacexpanse/SpaceXpanse-ROD-blockchain-specs.pdf">Historical specification</a> · <a href="./docs/SpaceXpanse_OpenSpeX_Whitepaper_v2.2.1_Dec2026.pdf#page=23">Reconciliation note</a> · <a href="https://explorer.rod.spacexpanse.org/">Configured block explorer</a></p>
+</div></section>
+<section id="links" class="section "><div class="wrap">
+<h2>Resources</h2>
+<div class="grid">
+<article class="card"><h3>Network</h3>
+<p>Inspect public chain transactions and records. Hosted availability may vary.</p>
+<p><a href="https://explorer.rod.spacexpanse.org/">Block explorer</a></p></article><article class="card"><h3>Developer resources</h3>
+<p>Full node, application library and API server.</p>
+<p><a href="https://github.com/SpaceXpanse/rod-core-wallet">Core source</a></p></article><article class="card"><h3>Experimental swaps</h3>
+<p>SpeXex beta documents non-custodial two-chain swap paths. No external cryptographic review; test only, not meaningful funds.</p>
+<p><a href="https://github.com/SpeXexHQ/SpeXex/tree/beta">SpeXex beta and limitations</a></p></article>
+</div>
+<div class="linkrow">
+<a href="https://github.com/SpaceXpanse/libspex/tree/dev">SpeX Library</a><a href="https://github.com/SpaceXpanse/rod-api-server">ROD API server</a><a href="https://docs.spacexpanse.org/">Documentation</a><a href="./docs/SpaceXpanse_OpenSpeX_Whitepaper_v2.2.1_Dec2026.pdf">Whitepaper</a><a href="./index.html#map">Project registry</a><a href="https://discord.gg/uPJdncgrBe">Discord support</a>
+</div>
+<p class="ref">Network and software information only. Not investment advice. Independent exchange and pool listings do not constitute endorsements.</p>
+</div></section>
+</main><footer><div class="wrap">
+<div class="linkrow">
+<a href="./index.html">SpaceXpanse</a><a href="./rod.html">ROD blockchain</a><a href="https://openspex.org/">OpenSpeX</a><a href="./docs/SpaceXpanse_OpenSpeX_Whitepaper_v2.2.1_Dec2026.pdf">Whitepaper</a><a href="./.well-known/spex.json">Discovery JSON</a><a href="./spex.md">Technical notes</a><a href="https://github.com/SpaceXpanse">GitHub</a><a href="mailto:hq@spacexpanse.org">Contact</a>
+</div>
+<p>© 2022-2026 SpaceXpanse. Check each project's license and current release status before use.</p>
+</div></footer>
+</body>
+</html>

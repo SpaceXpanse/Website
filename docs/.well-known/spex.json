@@ -1,0 +1,60 @@
+{
+  "spex_version": "0.1.0",
+  "entity": {
+    "name": "SpaceXpanse (SpeX)",
+    "homepage": "https://spacexpanse.org",
+    "description": "Open full-stack infrastructure for digital worlds. OpenSpeX is a SpaceXpanse product and emerging independently adoptable protocol for Verifiable Apps, Knowledge and Outcomes.",
+    "contact": "https://github.com/spacexpanse"
+  },
+  "contract_md": "https://spacexpanse.org/spex.md",
+  "trust": {
+    "assurance_tier": "self-asserted"
+  },
+  "capabilities": [
+    {
+      "id": "read_operating_contract",
+      "summary": "Read the discovery and operating notes for this website.",
+      "protocol": "https",
+      "method": "GET",
+      "endpoint": "https://spacexpanse.org/spex.md",
+      "auth": "none",
+      "emits_receipt": false
+    },
+    {
+      "id": "open_puzzle_arena",
+      "summary": "Open the Huarong Dao browser game; GET does not execute a task or issue a receipt.",
+      "protocol": "https",
+      "method": "GET",
+      "endpoint": "https://klotski.games.spacexpanse.com/",
+      "auth": "none",
+      "emits_receipt": false
+    },
+    {
+      "id": "inspect_openspex_protocol",
+      "summary": "Open the public OpenSpeX project overview; this is not a verification API.",
+      "protocol": "https",
+      "method": "GET",
+      "endpoint": "https://openspex.org/",
+      "auth": "none",
+      "emits_receipt": false
+    },
+    {
+      "id": "read_capability_manifest",
+      "summary": "Read this self-asserted discovery manifest.",
+      "protocol": "https",
+      "method": "GET",
+      "endpoint": "https://spacexpanse.org/.well-known/spex.json",
+      "auth": "none",
+      "emits_receipt": false
+    }
+  ],
+  "constraints": {
+    "max_l1_record_bytes": 2048,
+    "reputation_binding": "signer_pubkey_only",
+    "prohibited_actions": [
+      "custodial_key_submission",
+      "unthrottled_node_rpc_forwarding",
+      "transferable_name_reputation_carryover"
+    ]
+  }
+}

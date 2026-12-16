@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spacexpanse.org/schemas/spex-v0.1.0.schema.json",
+  "title": "ANGI Capability Manifest (spex.json)",
+  "description": "Initial website capability discovery manifest for ANGI (Agent Native Graph Interface); not a complete agent execution or verification protocol.",
+  "type": "object",
+  "required": [
+    "spex_version",
+    "entity",
+    "contract_md",
+    "trust",
+    "capabilities"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "spex_version": {
+      "type": "string",
+      "pattern": "^0\\.1\\.[0-9]+$",
+      "description": "Version of this discovery manifest schema, not a claim of full ANGI conformance."
+    },
+    "entity": {
+      "type": "object",
+      "required": [
+        "name",
+        "homepage",
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spex_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+\\.(rod|spex)$",
+          "description": "Optional on-chain SpeXID or decentralized DNS identifier."
+        },
+        "homepage": {
+          "type": "string",
+          "format": "uri"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 280
+        },
+        "contact": {
+          "type": "string"
+        }
+      }
+    },
+    "contract_md": {
+      "type": "string",
+      "format": "uri",
+      "description": "Canonical URL to the human and LLM operating contract (/spex.md)."
+    },
+    "trust": {
+      "type": "object",
+      "required": [
+        "assurance_tier"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "assurance_tier": {
+          "type": "string",
+          "enum": [
+            "self-asserted",
+            "manifest-pinned",
+            "execution-verified",
+            "hardware-attested"
+          ],
+          "description": "Asserted service-level assurance label. Consumers must independently check evidence before relying on a claim."
+        },
+        "manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "description": "SHA-256 digest of the canonical release or capability manifest."
+        },
+        "rod_name_anchor": {
+          "type": "string",
+          "description": "Optional claimed ROD name containing a manifest digest; independently verify the record and digest."
+        },
+        "signer_pubkey": {
+          "type": "string",
+          "description": "Non-transferable secp256k1 or Nostr npub key signing execution receipts."
+        },
+        "nostr_relays": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^wss://"
+          }
+        }
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "summary",
+          "protocol",
+          "endpoint",
+          "auth",
+          "emits_receipt"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "protocol": {
+            "type": "string",
+            "enum": [
+              "https",
+              "nostr",
+              "rod-rpc",
+              "webrtc"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "GET",
+              "POST",
+              "EVENT",
+              "RPC"
+            ]
+          },
+          "endpoint": {
+            "type": "string"
+          },
+          "auth": {
+            "type": "string",
+            "enum": [
+              "none",
+              "session-token",
+              "nostr-nip98",
+              "spexid-sig"
+            ]
+          },
+          "emits_receipt": {
+            "type": "boolean",
+            "description": "True only if this specific action returns a signed execution receipt; opening a web page does not."
+          },
+          "rate_limit": {
+            "type": "object",
+            "required": [
+              "requests",
+              "window_seconds"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "requests": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "window_seconds": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_l1_record_bytes": {
+          "type": "integer",
+          "const": 2048
+        },
+        "reputation_binding": {
+          "type": "string",
+          "const": "signer_pubkey_only"
+        },
+        "prohibited_actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
